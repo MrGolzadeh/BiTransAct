@@ -39,6 +39,22 @@ python scripts/evaluate.py
 
 The evaluation runs on CPU and scans all ten test sets. Use `--checkpoint PATH` to select another compatible 16-layer baseline checkpoint. Local Smith–Waterman alignment can make evaluation slow.
 
+## Four-seed repeated runs
+
+The experiment in `experiments/repeated_runs_4seeds/` trains BiTransAct with seeds 42, 2029, 2030 and 3407. It uses 60 epochs, batch size 256 and the shared benchmark splits.
+
+Install the dependencies from `requirements.txt`. From the repository root, prepare the input directory and run the script in PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force experiments/repeated_runs_4seeds/Data | Out-Null
+Copy-Item data/site_level/miRAW_Train_Validation.txt experiments/repeated_runs_4seeds/Data/
+Copy-Item data/gene_level_test_sets/miRAW_Test*.txt experiments/repeated_runs_4seeds/Data/
+Set-Location experiments/repeated_runs_4seeds
+python repeated_bitransact_seed_runs.py
+```
+
+The script writes outputs to `r1_comment4_repeated_runs_4seeds/` in the working directory. Generated results and weights are not included in this repository.
+
 ## Experiments
 
 Install the additional dependencies and prepare the working directories used by the experiment scripts.
