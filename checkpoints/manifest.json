@@ -1,0 +1,77 @@
+[
+  {
+    "path": "checkpoints/architecture_ablation/full.pt",
+    "bytes": 3567561,
+    "sha256": "1a86df65d37c3fe71364231eeb1c51a92da7a7289fb2a7019f52ecf3c5d4e9e4"
+  },
+  {
+    "path": "checkpoints/architecture_ablation/independent.pt",
+    "bytes": 3403239,
+    "sha256": "03ea584f674acba9b3bd08c73bbe171a2a11f9356aaf537f1796742c184f7826"
+  },
+  {
+    "path": "checkpoints/architecture_ablation/logistic.pt",
+    "bytes": 6349,
+    "sha256": "8ad98b03819e09e2f2820692d765542f37dd2b84b5bce479dbedeca6849549bf"
+  },
+  {
+    "path": "checkpoints/architecture_ablation/no_cross.pt",
+    "bytes": 3432305,
+    "sha256": "c9d6c10d53a9cc2bb16f956d20fa5204572fb11769c35ec1239efb99d0eea9fb"
+  },
+  {
+    "path": "checkpoints/architecture_ablation/one_way.pt",
+    "bytes": 3499933,
+    "sha256": "8a46c203eb06e8dcd69fe92a8a478f555fd92a1c1029e7b466e8c3634e66c644"
+  },
+  {
+    "path": "checkpoints/architecture_ablation/shallow.pt",
+    "bytes": 647609,
+    "sha256": "ed02793e12da520bce1a083636f57a66d2558948331fca9b16e19a8b25ae615f"
+  },
+  {
+    "path": "checkpoints/best_model.pth",
+    "bytes": 3595685,
+    "sha256": "c32b72ab16ab3035f85111d0bb0676c68bfb1fc3ca0e75d850614eb58c2e108b"
+  },
+  {
+    "path": "checkpoints/depth/12_layers.pth",
+    "bytes": 2757455,
+    "sha256": "03d2a3590dbdae91f7eb1063385fb7589779931866bf9b5f9d9208f9923f94c7"
+  },
+  {
+    "path": "checkpoints/depth/20_layers.pth",
+    "bytes": 4441359,
+    "sha256": "8a0c150a31d47c91efbd054e8cd21b18680d5b2e7cb257687b51d32a5a113b1f"
+  },
+  {
+    "path": "checkpoints/depth/8_layers.pth",
+    "bytes": 1915317,
+    "sha256": "99e60e391d4f4f98a708388f7551d1ed7129240aed6239b9a536e0f55f9899e3"
+  },
+  {
+    "path": "checkpoints/dst_directions/bidirectional.pt",
+    "bytes": 3567625,
+    "sha256": "0e73802d8870a162aa91fd54311ebe3ee305463198bd13a6432c79fb7d0b62e0"
+  },
+  {
+    "path": "checkpoints/dst_directions/oneway.pt",
+    "bytes": 3499997,
+    "sha256": "ee9bab1f49d7664f30a670c67634579a5bbb8f494bd0d284908428136acf9de6"
+  },
+  {
+    "path": "checkpoints/revision/original.pth",
+    "bytes": 3595685,
+    "sha256": "c32b72ab16ab3035f85111d0bb0676c68bfb1fc3ca0e75d850614eb58c2e108b"
+  },
+  {
+    "path": "checkpoints/revision/r1_c_full64.pth",
+    "bytes": 3593879,
+    "sha256": "4e2f36de8207068f4cc90bf9ef1c09cd500ad2426591887f689d1db1690524e3"
+  },
+  {
+    "path": "checkpoints/revision/r1_d_masked32.pth",
+    "bytes": 3593879,
+    "sha256": "d3d12c909151b8590915600f1860696591dcad7bd634ac16549e21c92ce57a57"
+  }
+]

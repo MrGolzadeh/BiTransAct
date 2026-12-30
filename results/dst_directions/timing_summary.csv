@@ -1,0 +1,3 @@
+direction,started_utc,status,reused_training,reused_predictions,training_seconds,predictions_seconds,analysis_seconds,report_seconds,finished_utc,elapsed_seconds,elapsed_hms
+bidirectional,2026-12-23T14:06:10.011652+00:00,complete,False,False,31900.583,6365.832,0.927,80.339,2026-12-24T00:45:22.095108+00:00,38352.083,10:39:12
+oneway,2026-12-24T00:45:23.484152+00:00,complete,False,False,29077.527,6143.867,0.81,77.011,2026-12-24T10:33:46.825200+00:00,35303.341,9:48:23
