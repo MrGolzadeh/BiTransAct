@@ -60,6 +60,26 @@
     "sha256": "ee9bab1f49d7664f30a670c67634579a5bbb8f494bd0d284908428136acf9de6"
   },
   {
+    "path": "checkpoints/repeated_runs_4seeds/seed_2029.pth",
+    "bytes": 3595685,
+    "sha256": "01fab0e965cc4cb0cb95dda2a237fad0fda75ddc04987f1706515cab9504797a"
+  },
+  {
+    "path": "checkpoints/repeated_runs_4seeds/seed_2030.pth",
+    "bytes": 3595685,
+    "sha256": "c4b819d40ea1bb2554e8a2cdd8ffd05638dac18be5127228e8885814daa54b65"
+  },
+  {
+    "path": "checkpoints/repeated_runs_4seeds/seed_3407.pth",
+    "bytes": 3595685,
+    "sha256": "cd370454bd18925322522cf0488b97247656cd139f8f9f4098d9cc759cf7e335"
+  },
+  {
+    "path": "checkpoints/repeated_runs_4seeds/seed_42.pth",
+    "bytes": 3595685,
+    "sha256": "2667cdc4190c7d6b48b28d07933cb948045d430e9a2bcb97cf59173a39f01886"
+  },
+  {
     "path": "checkpoints/revision/original.pth",
     "bytes": 3595685,
     "sha256": "c32b72ab16ab3035f85111d0bb0676c68bfb1fc3ca0e75d850614eb58c2e108b"

@@ -15,6 +15,7 @@ checkpoints/
   depth/                     8-, 12- and 20-layer checkpoints
   architecture_ablation/    Best checkpoints for six architecture arms
   dst_directions/           Bidirectional and one-way DST checkpoints
+  repeated_runs_4seeds/     Best checkpoint for each of four training seeds
   revision/                 Original and selected fine-tuned checkpoints
   manifest.json             Checkpoint sizes and SHA-256 digests
 experiments/
@@ -53,7 +54,9 @@ Set-Location experiments/repeated_runs_4seeds
 python repeated_bitransact_seed_runs.py
 ```
 
-The script writes outputs to `r1_comment4_repeated_runs_4seeds/` in the working directory. Generated results and weights are not included in this repository.
+The four runs measure variation across training seeds on fixed splits. The ten test sets share identifiers.
+
+The script writes outputs to `r1_comment4_repeated_runs_4seeds/` in the working directory. The selected weights are provided under `checkpoints/repeated_runs_4seeds/seed_<seed>.pth`. Generated reports are not included.
 
 ## Experiments
 
@@ -87,17 +90,19 @@ The public Mimosa benchmark is used as released. Please cite the original benchm
 | Mimosa | 0.75 | 0.67 | 0.92 | 0.58 | 0.79 | 0.89 |
 | **BiTransAct** | 0.7528 ± 0.0059 | 0.6731 ± 0.0047 | 0.9382 ± 0.0118 | 0.5675 ± 0.0000 | 0.7914 ± 0.0060 | 0.9020 ± 0.0169 |
 
-Compared with Mimosa, recall and NPV are higher by 0.0088 and 0.0100, accuracy, precision and F1 are essentially unchanged, and specificity is lower. None of these differences is statistically significant (paired t-test over ten test sets: recall *p* = 0.236, NPV *p* = 0.318), so they should be read as descriptive differences. BiTransAct has the best mean rank across the six metrics (2.06 versus 2.31 for Mimosa). The specificity has no spread because the negative pairs are identical in every test set.
+Compared with Mimosa, recall and NPV are higher by 0.0088 and 0.0100, accuracy and F1 are essentially unchanged, and specificity is lower. None of these differences is statistically significant (paired t-test over ten test sets: recall *p* = 0.236, NPV *p* = 0.318), so they should be read as descriptive differences. Precision definitions for the benchmark methods could not be verified as equivalent, so precision was excluded from paired inference. The specificity has no spread because the negative pairs are identical in every test set. The ten sets share identifiers and should not be treated as independent biological replications.
 
 **Effect of encoder depth** (BiTransAct, mean over the ten test sets; this is Table S1, Additional file 1 of the paper). "Best epoch" is the epoch of minimum validation loss.
 
-| Depth | Best epoch | Accuracy | Precision† | Recall | Specificity | F1 |
-|---|---|---|---|---|---|---|
-| 8 layers | 22 | 0.748 | 0.670 | 0.920 | 0.577 | 0.785 |
-| **16 layers** | 24 | 0.753 | 0.673 | 0.938 | 0.568 | 0.791 |
-| 26 layers | 57 | 0.692 | 0.620 | 0.945 | 0.438 | 0.754 |
+| Depth | Best epoch | Accuracy | Recall | Specificity | F1 |
+|---|---:|---:|---:|---:|---:|
+| 8 layers | 22 | 0.748 | 0.920 | 0.577 | 0.785 |
+| 12 layers | 8 | 0.6890 | 0.9400 | 0.4380 | 0.7514 |
+| **16 layers** | 24 | 0.75283 | 0.93814 | 0.56752 | 0.79144 |
+| 20 layers | 44 | 0.7330 | 0.9588 | 0.5073 | 0.7822 |
+| 26 layers | 57 | 0.692 | 0.945 | 0.438 | 0.754 |
 
-Going from 8 to 16 layers improved accuracy, recall and F1; 26 layers gave only a small recall gain while specificity, accuracy and F1 dropped. The 16-layer model was therefore retained.
+The 16-layer model had the highest accuracy and F1 among these depths. The 20-layer model had the highest recall. Each checkpoint was selected by minimum validation loss within its depth. The depth comparison is exploratory because test results were examined across depths.
 
 † Precision is computed with scikit-learn's `average_precision_score` on the hard class predictions, as in the evaluation code of this repository. It is not identical to TP / (TP + FP).
 
